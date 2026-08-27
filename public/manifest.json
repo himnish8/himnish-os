@@ -1,0 +1,16 @@
+{
+  "name": "Himnish Wali — Software Engineer · Systems Builder",
+  "short_name": "HIMNISH.OS",
+  "description": "Personal engineering portfolio and workstation for Himnish Wali.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030508",
+  "theme_color": "#030508",
+  "icons": [
+    {
+      "src": "/icon",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}
