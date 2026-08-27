@@ -131,29 +131,40 @@ export async function POST(req: NextRequest) {
     let deliveryProvider = '';
 
     // 4. Provider 1: FormSubmit Delivery
+    const siteOrigin = req.headers.get('origin') || process.env.NEXT_PUBLIC_SITE_URL || 'https://himnish-os.vercel.app';
     try {
       const fsResponse = await fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           'Accept': 'application/json',
+          'Origin': siteOrigin,
+          'Referer': `${siteOrigin}/contact`,
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) HIMNISH-OS/1.0',
         },
         body: JSON.stringify({
-          _subject: `[Portfolio] ${sanitizedData.subject} - from ${sanitizedData.name}`,
+          _subject: `[Portfolio Inquiry] ${sanitizedData.subject} - from ${sanitizedData.name}`,
           _replyto: sanitizedData.email,
           Name: sanitizedData.name,
           Email: sanitizedData.email,
           Topic: sanitizedData.subject,
           Message: sanitizedData.message,
           Timestamp: sanitizedData.receivedAtUtc,
+          _captcha: 'false',
+          _template: 'table',
         }),
       });
 
-      if (fsResponse.ok) {
+      const fsData = await fsResponse.json().catch(() => null);
+
+      if (fsResponse.ok && fsData && (fsData.success === 'true' || fsData.success === true)) {
         isDelivered = true;
         deliveryProvider = 'FormSubmit';
       } else {
-        console.warn(`[API/CONTACT] [Req:${requestId}] FormSubmit returned status: ${fsResponse.status}`);
+        console.warn(
+          `[API/CONTACT] [Req:${requestId}] FormSubmit response:`,
+          fsData ? fsData.message || JSON.stringify(fsData) : `Status ${fsResponse.status}`
+        );
       }
     } catch (fsErr) {
       console.warn(`[API/CONTACT] [Req:${requestId}] FormSubmit connection notice:`, fsErr instanceof Error ? fsErr.message : 'Error');
