@@ -23,8 +23,10 @@ const monoFont = JetBrains_Mono({
   display: 'swap',
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'https://himnish-os.vercel.app');
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://himnishwali.dev'),
+  metadataBase: new URL(siteUrl),
   title: 'Himnish Wali — Software Engineer · Systems Builder',
   description: 'Personal engineering portfolio and workstation for Himnish Wali. Building intelligent systems for difficult real-world problems spanning enterprise platforms, FinTech, AI, and IoT.',
   keywords: [
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://himnishwali.dev',
+    url: siteUrl,
     title: 'Himnish Wali — Software Engineer · Systems Builder',
     description: 'I build systems for difficult real-world problems. Enterprise software, FinTech, AI, and IoT.',
     siteName: 'HIMNISH.OS',

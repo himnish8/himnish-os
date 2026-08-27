@@ -3,7 +3,7 @@ import { projects } from '@/content/projects';
 import { engineeringNotes } from '@/content/notes';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://himnishwali.dev';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'https://himnish-os.vercel.app');
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
