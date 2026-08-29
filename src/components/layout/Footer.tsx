@@ -15,7 +15,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="border-t border-surface-border bg-[#030508] text-foreground/70 text-xs font-mono">
+    <footer className="border-t border-surface-border bg-[#030508] text-foreground/70 text-xs font-mono print:hidden no-print">
       {/* Top System Health Line */}
       <div className="border-b border-surface-border/60 bg-[#080b11]/80 py-3">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4 text-[11px]">

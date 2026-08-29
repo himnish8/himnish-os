@@ -44,7 +44,7 @@ export function SystemBar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-200 ${
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-200 print:hidden no-print ${
           isScrolled
             ? 'bg-[#030508]/95 backdrop-blur-md border-b border-surface-border py-2.5 shadow-2xl shadow-black/60'
             : 'bg-transparent py-4'
