@@ -96,7 +96,7 @@
 /* Comprehensive Print stylesheet for Single-Page A4 / Letter PDF export */
 @page {
   size: A4 portrait;
-  margin: 6mm 9mm 6mm 9mm;
+  margin: 10mm 12mm 10mm 12mm;
 }
 
 @media print {
@@ -108,8 +108,8 @@
   html, body {
     background: #ffffff !important;
     color: #0f172a !important;
-    font-size: 8.5pt !important;
-    line-height: 1.25 !important;
+    font-size: 9pt !important;
+    line-height: 1.35 !important;
     margin: 0 !important;
     padding: 0 !important;
     width: 100% !important;
