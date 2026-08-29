@@ -78,6 +78,110 @@ export const profile: ProfileData = {
       deliverables: ['NodeMCU ESP8266 Firmware', 'YOLO Multi-Class Classifiers', 'Node-RED Route Orchestration']
     }
   ],
+  experiences: [
+    {
+      company: 'ConsultIT Technologies Pvt. Ltd.',
+      role: 'Web Developer Intern — Testing and Cloud Infrastructure',
+      location: 'Greater Noida West / New Delhi, India',
+      period: 'May 2025 – July 2025',
+      mode: 'On-Site',
+      mentor: 'Dr. Ravi Ramakrishnan (Training Manager)',
+      summary: 'Engineered web testing pipelines, cloud infrastructure orchestration, and automated verification workflows under ISO 9001, 20000, and 27001 certified engineering environments.',
+      highlights: [
+        'Executed end-to-end web development testing and validation pipelines to ensure functional integrity and user journey reliability.',
+        'Assisted in cloud infrastructure provisioning, containerized service orchestration, and automated deployment environment validation.',
+        'Collaborated directly with engineering leadership and technical mentors on system defect triage, performance regression suites, and project delivery management.'
+      ],
+      technologies: ['Web Development', 'Test Automation', 'Cloud Infrastructure', 'System Verification', 'Project Management', 'ISO 27001 Standards']
+    }
+  ],
+  athleticAwards: [
+    {
+      id: 'award-jkd-2016-nat',
+      tier: 'Tier 1: National',
+      title: '20th National Jeet Kune-Do Championship',
+      level: 'National Championship',
+      award: 'Gold Medal (1st Place · National Champion)',
+      sport: 'Jeet Kune-Do (JKD)',
+      organizer: 'Jeet Kune-Do Federation of India (JKDFI)',
+      year: '2016',
+      dates: 'November 2016',
+      recipientContext: '1st Place National Gold Medalist in Martial Arts'
+    },
+    {
+      id: 'award-jkd-2014-nat',
+      tier: 'Tier 1: National',
+      title: '18th National Jeet Kune-Do Championship',
+      level: 'National Championship',
+      award: 'Bronze Medal (3rd Place)',
+      sport: 'Jeet Kune-Do (JKD)',
+      organizer: 'Jeet Kune-Do Federation of India (JKDFI) / JKD Sports Association U.P.',
+      year: '2014',
+      dates: '8th – 9th November 2014',
+      recipientContext: 'National Bronze Medalist'
+    },
+    {
+      id: 'award-tkd-2014-state',
+      tier: 'Tier 2: State & Regional',
+      title: 'Open State Taekwon-Do Championship',
+      level: 'State Championship (Uttar Pradesh)',
+      award: 'Gold Medal (1st Place · State Champion)',
+      sport: 'Taekwondo',
+      organizer: 'Sports Taekwon-Do Association of U.P. (STA)',
+      year: '2014',
+      dates: '28th – 29th September 2014',
+      venue: 'Ghaziabad Public School, Shastri Nagar, Ghaziabad',
+      recipientContext: 'U.P. State Gold Medalist'
+    },
+    {
+      id: 'award-jkd-delhi',
+      tier: 'Tier 2: State & Regional',
+      title: 'Jeet Kune-Do Sports Association Delhi Tournament',
+      level: 'State / Zonal Tournament',
+      award: 'Tournament Medalist (Octagonal Award)',
+      sport: 'Jeet Kune-Do (JKD)',
+      organizer: 'Jeet Kune-Do Sports Association Delhi',
+      year: '2015',
+      recipientContext: 'Zonal Tournament Medalist'
+    },
+    {
+      id: 'award-vb-2018-dist',
+      tier: 'Tier 3: District',
+      title: '34th District Volleyball Championship',
+      level: 'District Championship',
+      award: '1st Position (Gold Medal / District Winner)',
+      sport: 'Volleyball (Men)',
+      organizer: 'Ghaziabad District Volleyball Association (Affiliated to Volleyball U.P. & Olympic Association)',
+      year: '2018',
+      dates: '30th Nov – 1st Dec 2018',
+      venue: 'D.M.P.S. Ramprastha, Ghaziabad',
+      recipientContext: 'Representing Seth Anandram Jaipuria School'
+    },
+    {
+      id: 'award-tkd-2018-open',
+      tier: 'Tier 4: Open & Community',
+      title: '7th Open Taekwondo Championship',
+      level: 'Open / Invitational Championship',
+      award: 'Gold Medal (1st Place)',
+      sport: 'Taekwondo',
+      organizer: 'Vasundhara Taekwondo Academy',
+      year: '2018',
+      dates: '28th January 2018',
+      venue: 'Vanasthali Public School, Sector 10',
+      recipientContext: 'Invitational Gold Medalist'
+    },
+    {
+      id: 'award-community-service',
+      tier: 'Tier 4: Open & Community',
+      title: 'Community & Institutional Service Recognition',
+      level: 'Community / Institutional Service',
+      award: 'Silver Recognition Medal',
+      sport: 'Leadership & Community Service',
+      organizer: 'Community Service Organization ("Service to Elders...")',
+      year: '2019',
+      recipientContext: 'Recognized for Dedicated Community Welfare'
+    }
+  ],
   verifiedLinks: {
     github: 'https://github.com/himnish8',
     linkedin: 'https://www.linkedin.com/in/himnish-wali-89a4b9235/',

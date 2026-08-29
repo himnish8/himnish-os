@@ -128,6 +128,50 @@ export function RecruiterModal() {
           </div>
         </div>
 
+        {/* Professional Experience & Athletic Distinctions */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-xs">
+          {/* Industry Experience */}
+          <div className="p-4 rounded-2xl bg-surface border border-surface-border space-y-2">
+            <div className="flex items-center justify-between text-[11px] font-bold text-cyan-400 uppercase">
+              <span>INDUSTRY EXPERIENCE</span>
+              <span className="text-emerald-400 text-[10px]">MAY – JULY 2025</span>
+            </div>
+            <div className="font-sans">
+              <h4 className="font-bold text-foreground text-sm">ConsultIT Technologies Pvt. Ltd.</h4>
+              <p className="text-xs text-cyan-300 font-mono mt-0.5">Web Developer Intern — Testing & Cloud Infrastructure</p>
+              <p className="text-xs text-foreground/75 leading-relaxed mt-1">
+                Conducted end-to-end web testing, cloud infrastructure orchestration, and automated validation under ISO 9001 & 27001 standards. Mentored by Dr. Ravi Ramakrishnan.
+              </p>
+            </div>
+          </div>
+
+          {/* Athletic & Leadership Distinctions */}
+          <div className="p-4 rounded-2xl bg-surface border border-amber-500/30 space-y-2">
+            <div className="flex items-center justify-between text-[11px] font-bold text-amber-300 uppercase">
+              <span>LEADERSHIP & ATHLETIC HONORS</span>
+              <span className="text-amber-400 text-[10px]">NATIONAL & STATE</span>
+            </div>
+            <ul className="space-y-1.5 text-xs text-foreground/80 font-sans">
+              <li className="flex items-start gap-1.5">
+                <span className="text-amber-400 font-bold">🥇</span>
+                <span><strong>National Champion (Gold Medal):</strong> 20th National Jeet Kune-Do Championship (JKDFI, 2016)</span>
+              </li>
+              <li className="flex items-start gap-1.5">
+                <span className="text-amber-300 font-bold">🥉</span>
+                <span><strong>National Bronze Medalist:</strong> 18th National Jeet Kune-Do Championship (2014)</span>
+              </li>
+              <li className="flex items-start gap-1.5">
+                <span className="text-cyan-300 font-bold">🥇</span>
+                <span><strong>State Champion (Gold Medal):</strong> Open State Taekwondo Championship (U.P., 2014)</span>
+              </li>
+              <li className="flex items-start gap-1.5">
+                <span className="text-emerald-400 font-bold">🏐</span>
+                <span><strong>District Volleyball Champion (1st Place):</strong> 34th District Championship (2018)</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
         {/* 4 Flagship Projects Summary */}
         <div className="space-y-4 font-sans">
           <div className="flex items-center justify-between border-b border-surface-border pb-2">

@@ -60,7 +60,7 @@ export default function AboutPage() {
       {/* Current Stack Categories */}
       <section className="space-y-6">
         <div className="border-b border-surface-border pb-3">
-          <div className="text-xs font-mono text-brand-400 font-bold uppercase">
+          <div className="text-xs font-mono text-cyan-400 font-bold uppercase">
             CURRENT_STACK
           </div>
           <h2 className="text-2xl font-bold text-foreground">
@@ -74,7 +74,7 @@ export default function AboutPage() {
             <ul className="space-y-1 text-foreground/75">
               <li>• TypeScript / JavaScript</li>
               <li>• React 19 / React Router 7</li>
-              <li>• Next.js 15 / Vite</li>
+              <li>• Next.js / Vite</li>
               <li>• Tailwind CSS / IndexedDB</li>
             </ul>
           </div>
@@ -107,6 +107,51 @@ export default function AboutPage() {
               <li>• MQTT (Mosquitto) / PubSub</li>
               <li>• Node-RED Orchestration</li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Athletic Background & Elite Competitive Discipline */}
+      <section className="p-8 rounded-3xl bg-[#080b11] border border-amber-500/30 space-y-6 font-mono">
+        <div className="border-b border-surface-border pb-3 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+          <div>
+            <div className="text-xs text-amber-400 font-bold uppercase">
+              ATHLETIC_DISCIPLINE // COMPETITIVE HONORS
+            </div>
+            <h2 className="text-2xl font-bold text-foreground font-sans mt-0.5">
+              National Martial Arts & Competitive Athletics
+            </h2>
+          </div>
+          <span className="text-xs text-amber-300 font-mono">NATIONAL GOLD MEDALIST</span>
+        </div>
+
+        <p className="text-sm text-foreground/80 font-sans leading-relaxed">
+          Outside of software architecture, I have spent years competing in high-intensity combat sports and competitive team athletics. As a <strong>1st Place National Gold Medalist in Jeet Kune-Do</strong> and <strong>State Champion in Taekwondo</strong>, competitive martial arts instilled in me extreme composure under pressure, tactical awareness, and the relentless discipline required to decompose high-stress problem spaces and engineer decisive solutions.
+        </p>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-mono">
+          <div className="p-3.5 rounded-xl bg-surface border border-amber-500/30 space-y-1">
+            <span className="text-amber-400 font-bold block text-[11px]">🥇 NATIONAL GOLD (1ST)</span>
+            <span className="text-foreground font-bold font-sans text-xs">20th National JKD Championship</span>
+            <span className="text-foreground/50 block text-[10px]">Jeet Kune-Do Federation of India (2016)</span>
+          </div>
+
+          <div className="p-3.5 rounded-xl bg-surface border border-amber-500/20 space-y-1">
+            <span className="text-amber-200 font-bold block text-[11px]">🥉 NATIONAL BRONZE (3RD)</span>
+            <span className="text-foreground font-bold font-sans text-xs">18th National JKD Championship</span>
+            <span className="text-foreground/50 block text-[10px]">JKDFI / Sports Association U.P. (2014)</span>
+          </div>
+
+          <div className="p-3.5 rounded-xl bg-surface border border-cyan-500/30 space-y-1">
+            <span className="text-cyan-300 font-bold block text-[11px]">🥇 STATE GOLD (1ST)</span>
+            <span className="text-foreground font-bold font-sans text-xs">Open State Taekwondo Championship</span>
+            <span className="text-foreground/50 block text-[10px]">Sports Taekwon-Do Association U.P. (2014)</span>
+          </div>
+
+          <div className="p-3.5 rounded-xl bg-surface border border-emerald-500/30 space-y-1">
+            <span className="text-emerald-400 font-bold block text-[11px]">🏐 DISTRICT WINNER (1ST)</span>
+            <span className="text-foreground font-bold font-sans text-xs">34th District Volleyball Championship</span>
+            <span className="text-foreground/50 block text-[10px]">Ghaziabad District Volleyball Assoc. (2018)</span>
           </div>
         </div>
       </section>

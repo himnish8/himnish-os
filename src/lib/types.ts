@@ -148,6 +148,32 @@ export interface EngineeringNote {
   relatedProjectSlugs: string[];
 }
 
+export interface WorkExperience {
+  company: string;
+  role: string;
+  location: string;
+  period: string;
+  mode: string;
+  mentor?: string;
+  summary: string;
+  highlights: string[];
+  technologies: string[];
+}
+
+export interface AthleticAward {
+  id: string;
+  tier: 'Tier 1: National' | 'Tier 2: State & Regional' | 'Tier 3: District' | 'Tier 4: Open & Community';
+  title: string;
+  level: string;
+  award: string;
+  sport: string;
+  organizer: string;
+  year: string;
+  dates?: string;
+  venue?: string;
+  recipientContext?: string;
+}
+
 export interface ProfileData {
   name: string;
   positioning: string;
@@ -165,6 +191,8 @@ export interface ProfileData {
     description: string;
     deliverables: string[];
   }[];
+  experiences?: WorkExperience[];
+  athleticAwards?: AthleticAward[];
   verifiedLinks: {
     github: string;
     linkedin: string;
