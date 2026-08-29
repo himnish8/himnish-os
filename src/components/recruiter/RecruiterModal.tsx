@@ -140,7 +140,7 @@ export function RecruiterModal() {
               <h4 className="font-bold text-foreground text-sm">ConsultIT Technologies Pvt. Ltd.</h4>
               <p className="text-xs text-cyan-300 font-mono mt-0.5">Web Developer Intern — Testing & Cloud Infrastructure</p>
               <p className="text-xs text-foreground/75 leading-relaxed mt-1">
-                Conducted end-to-end web testing, cloud infrastructure orchestration, and automated validation under ISO 9001 & 27001 standards. Mentored by Dr. Ravi Ramakrishnan.
+                Conducted end-to-end web testing, cloud infrastructure orchestration, and automated validation under ISO 9001 & 27001 standards. Mentored by Dr. Ravi Ramakrishnan (Founder & CEO / Training Manager).
               </p>
             </div>
           </div>

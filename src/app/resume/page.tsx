@@ -184,7 +184,7 @@ export default function ResumePage() {
                       {exp.role} — <span className="text-cyan-300 print:text-neutral-900 font-bold">{exp.company}</span>
                     </h4>
                     <div className="text-xs text-foreground/80 font-medium print:text-[10.5px] print:text-neutral-600">
-                      <span>{exp.location}</span> · <span>Mentored by Dr. Ravi Ramakrishnan (Training Manager)</span>
+                      <span>{exp.location}</span> · <span>Mentored by Dr. Ravi Ramakrishnan (Founder & CEO / Training Manager)</span>
                     </div>
                   </div>
                   <span className="text-[11px] font-mono text-cyan-300 font-bold print:text-[11.5px] print:text-neutral-900 print:font-bold">{exp.period}</span>

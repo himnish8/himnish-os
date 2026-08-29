@@ -85,7 +85,7 @@ export const profile: ProfileData = {
       location: 'Greater Noida West / New Delhi, India',
       period: 'May 2025 – July 2025',
       mode: 'On-Site',
-      mentor: 'Dr. Ravi Ramakrishnan (Training Manager)',
+      mentor: 'Dr. Ravi Ramakrishnan (Founder & CEO / Training Manager)',
       summary: 'Engineered web testing pipelines, cloud infrastructure orchestration, and automated verification workflows under ISO 9001, 20000, and 27001 certified engineering environments.',
       highlights: [
         'Executed end-to-end web development testing and validation pipelines to ensure functional integrity and user journey reliability.',
